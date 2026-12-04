@@ -1,0 +1,4 @@
+# Keep CVs local only; they are not published on the site
+Steffi_Roy_Resume.pdf
+images/*Resume*.pdf
+.DS_Store
